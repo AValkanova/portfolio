@@ -2,6 +2,15 @@
 
 Hi. I'm Ana. I'm training in the profession of a QA engineer. This repo collects the testing work I'm building as I learn, covering both manual testing and test automation. 
 
+## What's inside
+
+### Manual testing
+- [Test cases](manual-testing/test-cases.md): test cases for the SauceDemo login page
+- [Bug reports](manual-testing/bug-reports/): defects found while testing 
+
+### Automation
+- API tests with Postman
+
 ## Skills I'm practicing 
 
 - Writing test cases and bug reports 
