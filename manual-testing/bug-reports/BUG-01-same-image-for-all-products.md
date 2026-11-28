@@ -11,7 +11,7 @@
 2. Log in as problem_user with the password secret_sauce
 3. View the product list on the Products page
 
-**Expected result:** Each product shows its own image, matching the product (this is what standard_user sees).
+**Expected result:** Each product shows its own image, matching the product.
 
 **Actual result:** Every product shows the same picture of a dog instead of its own image.
 
