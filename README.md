@@ -9,7 +9,7 @@ Hi. I'm Ana. I'm training in the profession of a QA engineer. This repo collects
 - [Bug reports](manual-testing/bug-reports/): defects found while testing 
 
 ### Automation
-- API tests with Postman
+- [Restful-Booker API tests](api-testing/): Postman collection with 7 flow requests and 4 negative tests
 
 ## Skills I'm practicing 
 
